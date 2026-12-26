@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberMiner</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header class="stats-bar">
+      <div class="balance-box">
+        <span class="label">БАЛАНС</span>
+        <div class="score-wrap">
+          <span class="coin-icon">💎</span>
+          <span id="score">0</span>
+        </div>
+      </div>
+      <div class="level-badge" id="rank">Новичок</div>
+    </header>
+
+    <main class="tap-zone">
+      <button id="tap-btn" class="tap-button">
+        <span class="emoji">🚀</span>
+      </button>
+      <div id="floating-texts"></div>
+    </main>
+
+    <section class="energy-section">
+      <div class="energy-info">
+        <span>⚡ Энергия</span>
+        <span id="energy-text">100 / 100</span>
+      </div>
+      <div class="progress-bar">
+        <div id="energy-fill" class="progress-fill"></div>
+      </div>
+    </section>
+
+    <section class="shop-section">
+      <h3>Улучшения</h3>
+      <div class="upgrade-card" onclick="buyUpgrade('click')">
+        <div class="upg-info">
+          <span class="upg-title">Мощность клика (+1)</span>
+          <span class="upg-desc">Сейчас: <b id="click-power-val">1</b> за тап</span>
+        </div>
+        <button class="upg-btn" id="btn-upg-click">💎 25</button>
+      </div>
+
+      <div class="upgrade-card" onclick="buyUpgrade('energy')">
+        <div class="upg-info">
+          <span class="upg-title">Запас энергии (+50)</span>
+          <span class="upg-desc">Максимум: <b id="max-energy-val">100</b></span>
+        </div>
+        <button class="upg-btn" id="btn-upg-energy">💎 50</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
